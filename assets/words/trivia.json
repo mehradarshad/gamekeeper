@@ -1,0 +1,602 @@
+[
+  [
+    "بزرگ‌ترین سیاره؟",
+    "Largest planet?",
+    "مشتری|زحل|زمین|زهره",
+    "Jupiter|Saturn|Earth|Venus"
+  ],
+  [
+    "پایتخت ژاپن؟",
+    "Capital of Japan?",
+    "توکیو|کیوتو|اوساکا|سئول",
+    "Tokyo|Kyoto|Osaka|Seoul"
+  ],
+  [
+    "نماد شیمیایی طلا؟",
+    "Chemical symbol of gold?",
+    "Au|Ag|Fe|Hg",
+    "Au|Ag|Fe|Hg"
+  ],
+  [
+    "کوچک‌ترین عدد اول؟",
+    "Smallest prime?",
+    "2|0|1|3",
+    "2|0|1|3"
+  ],
+  [
+    "نویسنده بینوایان؟",
+    "Author of Les Misérables?",
+    "هوگو|تولستوی|کامو|دیکنز",
+    "Hugo|Tolstoy|Camus|Dickens"
+  ],
+  [
+    "سودان در کدام قاره است؟",
+    "Continent of Sudan?",
+    "آفریقا|اروپا|آسیا|آمریکا",
+    "Africa|Europe|Asia|America"
+  ],
+  [
+    "بزرگ‌ترین اقیانوس؟",
+    "Largest ocean?",
+    "آرام|اطلس|هند|منجمد شمالی",
+    "Pacific|Atlantic|Indian|Arctic"
+  ],
+  [
+    "ریشه دوم مثبت ۱۴۴؟",
+    "Positive square root of 144?",
+    "12|11|14|13",
+    "12|11|14|13"
+  ],
+  [
+    "سیاره سرخ؟",
+    "Red planet?",
+    "مریخ|زمین|عطارد|زهره",
+    "Mars|Earth|Mercury|Venus"
+  ],
+  [
+    "کدام پستاندار است؟",
+    "Which is a mammal?",
+    "دلفین|کوسه|قزل‌آلا|ماهی تن",
+    "Dolphin|Shark|Trout|Tuna"
+  ],
+  [
+    "شش‌ضلعی چند ضلع دارد؟",
+    "How many sides in a hexagon?",
+    "6|7|8|5",
+    "6|7|8|5"
+  ],
+  [
+    "سازنده برق از نور؟",
+    "Which converts light to electricity?",
+    "سلول خورشیدی|قطب‌نما|آینه|منشور",
+    "Solar cell|Compass|Mirror|Prism"
+  ],
+  [
+    "پایتخت فرانسه کجاست؟",
+    "What is the capital of France?",
+    "پاریس|لیون|نیس|مارسی",
+    "Paris|Lyon|Nice|Marseille"
+  ],
+  [
+    "کدام شهر در ایتالیاست؟",
+    "Which city is in Italy?",
+    "ونیز|وین|لیسبون|آتن",
+    "Venice|Vienna|Lisbon|Athens"
+  ],
+  [
+    "کدام کشور در آمریکای جنوبی است؟",
+    "Which country is in South America?",
+    "پرو|مکزیک|اسپانیا|مصر",
+    "Peru|Mexico|Spain|Egypt"
+  ],
+  [
+    "پایتخت استرالیا کجاست؟",
+    "What is the capital of Australia?",
+    "کانبرا|سیدنی|ملبورن|پرت",
+    "Canberra|Sydney|Melbourne|Perth"
+  ],
+  [
+    "کدام رود از مصر می‌گذرد؟",
+    "Which river flows through Egypt?",
+    "نیل|دانوب|سن|آمازون",
+    "Nile|Danube|Seine|Amazon"
+  ],
+  [
+    "برج ایفل در کدام شهر است؟",
+    "Where is the Eiffel Tower?",
+    "پاریس|رم|مادرید|برلین",
+    "Paris|Rome|Madrid|Berlin"
+  ],
+  [
+    "کدام کشور شبیه چکمه است؟",
+    "Which country resembles a boot?",
+    "ایتالیا|نروژ|یونان|فنلاند",
+    "Italy|Norway|Greece|Finland"
+  ],
+  [
+    "پایتخت کانادا کجاست؟",
+    "What is the capital of Canada?",
+    "اتاوا|تورنتو|مونترال|ونکوور",
+    "Ottawa|Toronto|Montreal|Vancouver"
+  ],
+  [
+    "اورست در کدام رشته‌کوه است؟",
+    "Which mountain range contains Everest?",
+    "هیمالیا|آلپ|آند|زاگرس",
+    "Himalayas|Alps|Andes|Zagros"
+  ],
+  [
+    "بزرگ‌ترین قاره از نظر مساحت کدام است؟",
+    "Which continent has the largest area?",
+    "آسیا|آفریقا|اروپا|آمریکای شمالی",
+    "Asia|Africa|Europe|North America"
+  ],
+  [
+    "سی‌وسه‌پل در کدام شهر است؟",
+    "Which city is home to Si-o-se-pol?",
+    "اصفهان|شیراز|تبریز|یزد",
+    "Isfahan|Shiraz|Tabriz|Yazd"
+  ],
+  [
+    "آرامگاه حافظ در کدام شهر است؟",
+    "Which city is home to the tomb of Hafez?",
+    "شیراز|مشهد|کرمان|قم",
+    "Shiraz|Mashhad|Kerman|Qom"
+  ],
+  [
+    "کدام دریا در شمال ایران است؟",
+    "Which sea lies north of Iran?",
+    "خزر|عمان|سرخ|سیاه",
+    "Caspian|Arabian|Red|Black"
+  ],
+  [
+    "برج میلاد در کدام شهر قرار دارد؟",
+    "Where is Milad Tower?",
+    "تهران|رشت|اهواز|همدان",
+    "Tehran|Rasht|Ahvaz|Hamadan"
+  ],
+  [
+    "پایتخت ترکیه کجاست؟",
+    "What is the capital of Türkiye?",
+    "آنکارا|استانبول|ازمیر|آنتالیا",
+    "Ankara|Istanbul|Izmir|Antalya"
+  ],
+  [
+    "کدام کشور با ایران مرز زمینی دارد؟",
+    "Which country shares a land border with Iran?",
+    "ارمنستان|هند|مصر|قطر",
+    "Armenia|India|Egypt|Qatar"
+  ],
+  [
+    "کدام اقیانوس میان اروپا و آمریکای شمالی است؟",
+    "Which ocean lies between Europe and North America?",
+    "اطلس|هند|آرام|جنوبی",
+    "Atlantic|Indian|Pacific|Southern"
+  ],
+  [
+    "زبان رسمی برزیل چیست؟",
+    "What is the official language of Brazil?",
+    "پرتغالی|اسپانیایی|فرانسوی|انگلیسی",
+    "Portuguese|Spanish|French|English"
+  ],
+  [
+    "پایتخت کرهٔ جنوبی کجاست؟",
+    "What is the capital of South Korea?",
+    "سئول|پکن|بانکوک|توکیو",
+    "Seoul|Beijing|Bangkok|Tokyo"
+  ],
+  [
+    "اهرام جیزه در کدام کشورند؟",
+    "Which country has the pyramids of Giza?",
+    "مصر|عراق|مکزیک|هند",
+    "Egypt|Iraq|Mexico|India"
+  ],
+  [
+    "نزدیک‌ترین سیاره به خورشید کدام است؟",
+    "Which planet is closest to the Sun?",
+    "عطارد|زهره|زمین|مریخ",
+    "Mercury|Venus|Earth|Mars"
+  ],
+  [
+    "قمر طبیعی زمین چیست؟",
+    "What is Earth's natural satellite?",
+    "ماه|مریخ|خورشید|زهره",
+    "Moon|Mars|Sun|Venus"
+  ],
+  [
+    "کدام یک ستاره است؟",
+    "Which is a star?",
+    "خورشید|ماه|مشتری|زمین",
+    "Sun|Moon|Jupiter|Earth"
+  ],
+  [
+    "کدام سیاره به حلقه‌های بزرگش معروف است؟",
+    "Which planet is famous for its broad rings?",
+    "زحل|زمین|زهره|عطارد",
+    "Saturn|Earth|Venus|Mercury"
+  ],
+  [
+    "کهکشان منظومهٔ شمسی چه نام دارد؟",
+    "Which galaxy contains our solar system?",
+    "راه شیری|آندرومدا|مثلث|گرداب",
+    "Milky Way|Andromeda|Triangulum|Whirlpool"
+  ],
+  [
+    "زمین تقریباً در چه مدتی به دور خورشید می‌گردد؟",
+    "How long does Earth take to orbit the Sun?",
+    "یک سال|یک روز|یک ماه|یک هفته",
+    "One year|One day|One month|One week"
+  ],
+  [
+    "کدام پدیده عامل شب و روز است؟",
+    "What causes day and night on Earth?",
+    "چرخش زمین|حرکت ماه|باد|جزر و مد",
+    "Earth's rotation|Moon's orbit|Wind|Tides"
+  ],
+  [
+    "نماد شیمیایی اکسیژن چیست؟",
+    "What is the chemical symbol for oxygen?",
+    "O|C|N|H",
+    "O|C|N|H"
+  ],
+  [
+    "فرمول شیمیایی آب چیست؟",
+    "What is the chemical formula for water?",
+    "H₂O|CO₂|O₂|H₂",
+    "H₂O|CO₂|O₂|H₂"
+  ],
+  [
+    "نماد شیمیایی آهن چیست؟",
+    "What is the chemical symbol for iron?",
+    "Fe|Au|Cu|Ag",
+    "Fe|Au|Cu|Ag"
+  ],
+  [
+    "بیشترین گاز جو زمین کدام است؟",
+    "Which gas is most abundant in Earth's atmosphere?",
+    "نیتروژن|اکسیژن|هلیوم|هیدروژن",
+    "Nitrogen|Oxygen|Helium|Hydrogen"
+  ],
+  [
+    "تبدیل مایع به جامد چه نام دارد؟",
+    "What is the change from liquid to solid called?",
+    "انجماد|تبخیر|ذوب|میعان",
+    "Freezing|Evaporation|Melting|Condensation"
+  ],
+  [
+    "یخ آب خالص در فشار معمول در چند درجهٔ سلسیوس ذوب می‌شود؟",
+    "At normal pressure, at what Celsius temperature does pure ice melt?",
+    "0|10|50|100",
+    "0|10|50|100"
+  ],
+  [
+    "کدام ابزار دما را اندازه می‌گیرد؟",
+    "Which instrument measures temperature?",
+    "دماسنج|فشارسنج|قطب‌نما|خط‌کش",
+    "Thermometer|Barometer|Compass|Ruler"
+  ],
+  [
+    "واحد اندازه‌گیری جریان الکتریکی چیست؟",
+    "What is the SI unit of electric current?",
+    "آمپر|ولت|وات|ژول",
+    "Ampere|Volt|Watt|Joule"
+  ],
+  [
+    "کدام ماده در دمای اتاق مایع است؟",
+    "Which substance is liquid at room temperature?",
+    "جیوه|آهن|مس|نمک",
+    "Mercury|Iron|Copper|Salt"
+  ],
+  [
+    "صدا در کدام محیط منتشر نمی‌شود؟",
+    "Where can sound not travel?",
+    "خلأ|آب|هوا|فولاد",
+    "Vacuum|Water|Air|Steel"
+  ],
+  [
+    "کدام وسیله برای دیدن اجرام دور آسمان است؟",
+    "Which instrument helps us see distant stars?",
+    "تلسکوپ|میکروسکوپ|پریسکوپ|قطب‌نما",
+    "Telescope|Microscope|Periscope|Compass"
+  ],
+  [
+    "کدام جانور هشت پا دارد؟",
+    "Which animal has eight legs?",
+    "عنکبوت|مورچه|ملخ|پروانه",
+    "Spider|Ant|Grasshopper|Butterfly"
+  ],
+  [
+    "کدام پرنده توان پرواز ندارد؟",
+    "Which bird cannot fly?",
+    "شترمرغ|عقاب|گنجشک|کبوتر",
+    "Ostrich|Eagle|Sparrow|Pigeon"
+  ],
+  [
+    "کدام جانور دوزیست است؟",
+    "Which animal is an amphibian?",
+    "قورباغه|تمساح|مار|لاک‌پشت",
+    "Frog|Crocodile|Snake|Turtle"
+  ],
+  [
+    "کدام جانور با آبشش تنفس می‌کند؟",
+    "Which animal breathes with gills?",
+    "ماهی قرمز|نهنگ|دلفین|فُک",
+    "Goldfish|Whale|Dolphin|Seal"
+  ],
+  [
+    "کدام جانور بلندترین گردن را دارد؟",
+    "Which of these animals has the longest neck?",
+    "زرافه|اسب|شتر|گورخر",
+    "Giraffe|Horse|Camel|Zebra"
+  ],
+  [
+    "کدام حشره عسل تولید می‌کند؟",
+    "Which insect is known for making honey?",
+    "زنبور عسل|کفشدوزک|سنجاقک|جیرجیرک",
+    "Honeybee|Ladybird|Dragonfly|Cricket"
+  ],
+  [
+    "کدام بخش گیاه معمولاً آب را از خاک جذب می‌کند؟",
+    "Which part of a plant usually absorbs water from soil?",
+    "ریشه|گل|میوه|دانه",
+    "Roots|Flowers|Fruit|Seeds"
+  ],
+  [
+    "کدام جانور کیسه‌دار است؟",
+    "Which is a marsupial?",
+    "کانگورو|خرس|ببر|اسفنج",
+    "Kangaroo|Bear|Tiger|Sponge"
+  ],
+  [
+    "بزرگ‌ترین جانور زندهٔ زمین چیست؟",
+    "What is the largest living animal?",
+    "نهنگ آبی|فیل آفریقایی|کوسه سفید|زرافه",
+    "Blue whale|African elephant|Great white shark|Giraffe"
+  ],
+  [
+    "کدام میوه روی درخت نخل خرما رشد می‌کند؟",
+    "What grows on a date palm?",
+    "خرما|سیب|انجیر|هلو",
+    "Dates|Apples|Figs|Peaches"
+  ],
+  [
+    "مجموع زاویه‌های داخلی مثلث روی صفحه چند درجه است؟",
+    "How many degrees do the angles of a plane triangle add up to?",
+    "180|90|270|360",
+    "180|90|270|360"
+  ],
+  [
+    "یک مکعب چند وجه دارد؟",
+    "How many faces does a cube have?",
+    "6|8|12|4",
+    "6|8|12|4"
+  ],
+  [
+    "یک مکعب چند رأس دارد؟",
+    "How many vertices does a cube have?",
+    "8|6|10|12",
+    "8|6|10|12"
+  ],
+  [
+    "حاصل ۷ ضربدر ۸ چند است؟",
+    "What is 7 times 8?",
+    "56|54|48|64",
+    "56|54|48|64"
+  ],
+  [
+    "یک چهارم ۲۰۰ چند است؟",
+    "What is one quarter of 200?",
+    "50|25|40|100",
+    "50|25|40|100"
+  ],
+  [
+    "سه ساعت چند دقیقه است؟",
+    "How many minutes are in three hours?",
+    "180|120|150|210",
+    "180|120|150|210"
+  ],
+  [
+    "یک کیلومتر چند متر است؟",
+    "How many metres are in a kilometre?",
+    "1000|100|10|10000",
+    "1000|100|10|10000"
+  ],
+  [
+    "کدام عدد بر سه بخش‌پذیر است؟",
+    "Which number is divisible by three?",
+    "42|41|43|44",
+    "42|41|43|44"
+  ],
+  [
+    "کدام عدد اول است؟",
+    "Which number is prime?",
+    "17|15|21|27",
+    "17|15|21|27"
+  ],
+  [
+    "یک زاویهٔ قائمه چند درجه است؟",
+    "How many degrees are in a right angle?",
+    "90|45|60|180",
+    "90|45|60|180"
+  ],
+  [
+    "یک شبانه‌روز چند ثانیه است؟",
+    "How many seconds are in 24 hours?",
+    "86400|1440|3600|43200",
+    "86400|1440|3600|43200"
+  ],
+  [
+    "بعد از ۱، ۴، ۹ و ۱۶ کدام مربع کامل می‌آید؟",
+    "Which square follows 1, 4, 9 and 16?",
+    "25|20|24|36",
+    "25|20|24|36"
+  ],
+  [
+    "عدد رومی X چه مقداری دارد؟",
+    "What does the Roman numeral X represent?",
+    "10|5|50|100",
+    "10|5|50|100"
+  ],
+  [
+    "کدام کسر با نصف برابر است؟",
+    "Which fraction equals one half?",
+    "3/6|2/5|3/4|1/3",
+    "3/6|2/5|3/4|1/3"
+  ],
+  [
+    "یک سال کبیسهٔ میلادی چند روز دارد؟",
+    "How many days are in a Gregorian leap year?",
+    "366|365|364|360",
+    "366|365|364|360"
+  ],
+  [
+    "محیط مربعی به ضلع ۵ چند است؟",
+    "What is the perimeter of a square of side 5?",
+    "20|25|10|15",
+    "20|25|10|15"
+  ],
+  [
+    "شاهنامه اثر کیست؟",
+    "Who wrote the Shahnameh?",
+    "فردوسی|حافظ|سعدی|مولوی",
+    "Ferdowsi|Hafez|Saadi|Rumi"
+  ],
+  [
+    "گلستان اثر کدام شاعر است؟",
+    "Who wrote the Golestan?",
+    "سعدی|خیام|فردوسی|عطار",
+    "Saadi|Khayyam|Ferdowsi|Attar"
+  ],
+  [
+    "نقاش مونالیزا کیست؟",
+    "Who painted the Mona Lisa?",
+    "داوینچی|ون‌گوگ|پیکاسو|دالی",
+    "Leonardo da Vinci|Van Gogh|Picasso|Dalí"
+  ],
+  [
+    "تابلوی شب پرستاره اثر کیست؟",
+    "Who painted The Starry Night?",
+    "ون‌گوگ|مونه|رامبرانت|میکل‌آنژ",
+    "Van Gogh|Monet|Rembrandt|Michelangelo"
+  ],
+  [
+    "خالق نمایشنامهٔ هملت کیست؟",
+    "Who wrote Hamlet?",
+    "شکسپیر|مولیر|چخوف|گوته",
+    "Shakespeare|Molière|Chekhov|Goethe"
+  ],
+  [
+    "کدام ساز با آرشه نواخته می‌شود؟",
+    "Which instrument is usually played with a bow?",
+    "ویولن|فلوت|ترومپت|دف",
+    "Violin|Flute|Trumpet|Tambourine"
+  ],
+  [
+    "کدام ساز بادی است؟",
+    "Which is a wind instrument?",
+    "فلوت|پیانو|تنبک|گیتار",
+    "Flute|Piano|Drum|Guitar"
+  ],
+  [
+    "هنر تا زدن کاغذ ژاپنی چه نام دارد؟",
+    "What is the Japanese art of folding paper called?",
+    "اوریگامی|خوشنویسی|سفالگری|کلاژ",
+    "Origami|Calligraphy|Pottery|Collage"
+  ],
+  [
+    "ترکیب نور قرمز و سبز چه رنگی می‌سازد؟",
+    "What colour do red and green light make together?",
+    "زرد|آبی|بنفش|مشکی",
+    "Yellow|Blue|Purple|Black"
+  ],
+  [
+    "در چاپ چهاررنگ، K معمولاً نشان‌دهندهٔ کدام رنگ است؟",
+    "Which ink does K represent in CMYK printing?",
+    "مشکی|سبز|نارنجی|قرمز",
+    "Black|Green|Orange|Red"
+  ],
+  [
+    "هر تیم فوتبال در شروع بازی استاندارد چند بازیکن در زمین دارد؟",
+    "How many players start on the field per full football team?",
+    "11|9|7|12",
+    "11|9|7|12"
+  ],
+  [
+    "هر تیم بسکتبال استاندارد چند بازیکن هم‌زمان در زمین دارد؟",
+    "How many players per team are on court in standard basketball?",
+    "5|6|7|8",
+    "5|6|7|8"
+  ],
+  [
+    "در والیبال سالنی هر تیم چند بازیکن در زمین دارد؟",
+    "How many players per team are on court in indoor volleyball?",
+    "6|5|7|9",
+    "6|5|7|9"
+  ],
+  [
+    "صفحهٔ شطرنج چند خانه دارد؟",
+    "How many squares make up a chessboard?",
+    "64|32|81|100",
+    "64|32|81|100"
+  ],
+  [
+    "کدام مهرهٔ شطرنج به شکل L حرکت می‌کند؟",
+    "Which chess piece moves in an L shape?",
+    "اسب|فیل|رخ|وزیر",
+    "Knight|Bishop|Rook|Queen"
+  ],
+  [
+    "در کدام ورزش توپ پردار به کار می‌رود؟",
+    "Which sport uses a shuttlecock?",
+    "بدمینتون|تنیس|اسکواش|پینگ‌پنگ",
+    "Badminton|Tennis|Squash|Table tennis"
+  ],
+  [
+    "حلقه‌های نشان المپیک چندتا هستند؟",
+    "How many rings are in the Olympic symbol?",
+    "5|4|6|7",
+    "5|4|6|7"
+  ],
+  [
+    "تعداد مهره‌های هر بازیکن در شروع شطرنج چندتاست؟",
+    "How many pieces does each chess player start with?",
+    "16|8|12|20",
+    "16|8|12|20"
+  ],
+  [
+    "کدام وسیله برای ورود متن به رایانه است؟",
+    "Which device is used for typing text?",
+    "صفحه‌کلید|بلندگو|نمایشگر|چاپگر",
+    "Keyboard|Speaker|Monitor|Printer"
+  ],
+  [
+    "هر بایت استاندارد چند بیت است؟",
+    "How many bits are in a standard byte?",
+    "8|4|16|32",
+    "8|4|16|32"
+  ],
+  [
+    "کدام پسوند مربوط به تصویر است؟",
+    "Which file extension is for an image?",
+    "PNG|TXT|CSV|MP3",
+    "PNG|TXT|CSV|MP3"
+  ],
+  [
+    "کدام یک مرورگر وب است؟",
+    "Which of these is a web browser?",
+    "فایرفاکس|اکسل|فتوشاپ|ورد",
+    "Firefox|Excel|Photoshop|Word"
+  ],
+  [
+    "در مبنای دو از چند رقم مختلف استفاده می‌شود؟",
+    "How many distinct digits does binary use?",
+    "2|8|10|16",
+    "2|8|10|16"
+  ],
+  [
+    "یک ساعت و نیم چند دقیقه است؟",
+    "How many minutes are in an hour and a half?",
+    "90|60|75|120",
+    "90|60|75|120"
+  ]
+]

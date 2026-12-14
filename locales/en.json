@@ -1,0 +1,16 @@
+{
+"spy":["🕵️ Spy","One player gets a different word. Give clues in turns and vote privately. Only a unique top vote catches the spy.","Speak, then pass.","Use a group or call and pass."],
+"mafia":["🌙 Mafia","At night Mafia pick a victim, the doctor saves and the detective checks (🕶 Mafia or 🏙 town). Discuss by day, then vote privately. Ties spare everyone. Mafia win at parity.","Keep phones private.","Discuss by group or call."],
+"raaz":["🤫 Whose secret?","Send a harmless statement by DM. Players guess the author. All names and statements are revealed to the room at the end.","Skip your own statement.","Vote by DM."],
+"fake":["🎨 Fake artist","One artist gets only the category. Add one stroke each. After a round the host opens voting. A caught artist gets a final guess.","Pass a sheet of paper.","Use a shared whiteboard or edit a picture in the group."],
+"charades":["🎭 Charades","Act out the word silently.","The actor selects the correct guesser by DM.","Use video chat and /guess."],
+"truths":["🤥 Two truths and a lie","The speaker submits two truths then a lie. Find the lie after shuffling.","Discuss together.","Discuss in a group or call."],
+"names":["🔤 Categories","Submit a name, city and food with the given letter. Unique answers earn 10, shared ones 5. Host may reject invalid sheets.","Review together.","Review in the room."],
+"dare":["🎤 Truth or dare","Choose in turn. Passing is always allowed. Unranked.","Speak or perform.","Use a group or call."],
+"who":["❓ Who am I?","One person asks yes/no questions to find the hidden word.","Submit with /guess.","Discuss in a group or call, then /guess."],
+"taboo":["🚫 Forbidden word","Give clues without saying the target or forbidden word. Host judges fouls.","Submit using /guess.","Use a group or call and /guess."],
+"rps":["✊ Rock paper scissors","Moves stay hidden until both choose.","Use separate phones.","Tap in chat."],
+"xo":["⭕ Tic-tac-toe","Get three in a row.","Take turns.","Use the shared board."],
+"number":["🔢 Guess the number","Find the number from 1 to 1000 with higher/lower hints.","Take turns.","Use /number."],
+"quiz":["💡 Trivia","Five questions. Most correct answers win. Solo is practice.","Answer independently.","Answers are hidden until all submit."]
+}

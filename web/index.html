@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#faf7ef">
+  <title>GameKeeper · گردانندهٔ بازی</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" media="print" onload="this.media='all'">
+  <style>
+    :root {
+      --paper: #faf7ef;
+      --ink: #232035;
+      --muted: #605e6a;
+      --orange: #ff622f;
+      --line: #e4dfd4;
+      --bottom: max(env(safe-area-inset-bottom, 0px), var(--tg-content-safe-area-inset-bottom, 0px));
+      font: 16px/1.6 Vazirmatn, system-ui, sans-serif;
+      color: var(--ink);
+      background: var(--paper);
+    }
+    * { box-sizing: border-box }
+    body, h1, h2, p { margin: 0 }
+    body { -webkit-tap-highlight-color: transparent }
+    button {
+      font: inherit;
+      color: inherit;
+      background: transparent;
+      border: 0;
+      cursor: pointer;
+      padding: 0;
+      touch-action: manipulation;
+      transition: transform .14s, background-color .18s;
+    }
+    button:active { transform: scale(.96) }
+    button:disabled { opacity: .35; cursor: default }
+    button:focus-visible { outline: 3px solid #5546db; outline-offset: 3px }
+    svg { width: 21px; height: 21px; flex-shrink: 0; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round }
+    main {
+      max-width: 860px;
+      margin: auto;
+      padding: calc(12px + env(safe-area-inset-top, 0px)) clamp(15px,4vw,28px) calc(32px + var(--bottom));
+    }
+    header, .row, .brand, .choice, .stepper, .pill, .action, .caption, .summary {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    header, .row, .caption { justify-content: space-between }
+    header { margin-bottom: 19px }
+    .brand { font: 900 23px/1 'Avenir Next', system-ui, sans-serif; letter-spacing: -1.35px; gap: 7px }
+    .brand svg { width: 38px; height: 38px; transform: rotate(-12deg) }
+    .pill { font-size: 14px; font-weight: 700; justify-content: center; min-height: 44px; padding: 0 14px; border-radius: 24px }
+    #lang { background: white; border: 1px solid var(--line); font: bold 14px system-ui }
+    #lang svg { width: 18px }
+    h1 { font-size: clamp(25px,6.6vw,32px); font-weight: 900; line-height: 1.5; margin-bottom: 12px }
+    :lang(en) h1 { letter-spacing: -1px }
+    .controls {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: white;
+      border: 1px solid var(--line);
+      padding: 9px;
+      border-radius: 21px;
+      gap: 8px;
+      box-shadow: 0 3px 0 #30271a08;
+    }
+    .choice { flex: 1; background: #f3f1eb; border-radius: 14px; gap: 0 }
+    .choice button { flex: 1; border-radius: 14px; font-size: 14px; padding: 0 6px; gap: 5px }
+    .choice [aria-pressed=true] { background: var(--ink); color: white }
+    .choice svg { width: 18px }
+    .stepper { gap: 0; justify-content: space-between }
+    .stepper button, #close { width: 44px; height: 44px; display: grid; place-items: center; border-radius: 50% }
+    .stepper button { font: 500 24px system-ui; background: #f5f2eb; border: 3px solid white }
+    .quantity { display: grid; position: relative; align-items: center; min-height: 44px }
+    #size { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; font-size: 16px }
+    .quantity:focus-within { outline: 2px solid #5546db; border-radius: 6px }
+    #roll[hidden] { display: none }
+    #count { min-width: 52px; text-align: center; font-size: 15px; font-weight: 800 }
+    .row { margin: 21px 0 10px }
+    h2 { font-size: 19px; font-weight: 900 }
+    #roll { color: #a43312; background: #ffe4d5 }
+    #roll svg { transform: rotate(-14deg) }
+    #list { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 14px 12px }
+    .game {
+      --paint: #ffcd51;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      background: var(--paint);
+      border-radius: 22px;
+      text-align: start;
+      box-shadow: inset 0 -3px 0 #23152813;
+    }
+    canvas { display: block; height: auto; width: 100%; aspect-ratio: 200/130; object-fit: contain; pointer-events: none }
+    .game canvas { margin-top: 5px; transition: transform .24s }
+    .caption { width: 100%; flex: 1; align-items: center; padding: 4px 13px 15px; gap: 4px }
+    .caption strong { display: block; font-size: clamp(16px,4.4vw,19px); line-height: 1.45; font-weight: 900 }
+    .caption small { display: block; font-size: 13px; font-weight: 500; margin-top: 2px }
+    .arrow { flex: none; width: 29px; height: 29px; display: grid; place-items: center; border-radius: 50%; background: #ffffffa6 }
+    .arrow::before { content: ''; width: 7px; height: 7px; border: solid var(--ink); border-width: 2px 2px 0 0; transform: translateX(-1px) rotate(45deg) }
+    [dir=rtl] .arrow { transform: rotate(180deg) }
+    body:has(dialog[open]) { overflow: hidden }
+    dialog {
+      border: 0;
+      border-radius: 30px 30px 0 0;
+      width: min(100%,480px);
+      max-width: 100%;
+      max-height: 94vh;
+      max-height: 94dvh;
+      background: var(--paper);
+      color: inherit;
+      margin: auto auto 0;
+      padding: 0;
+      overscroll-behavior: contain;
+    }
+    dialog[open] { animation: rise .2s ease-out }
+    dialog::backdrop { background: #1d192c86; backdrop-filter: blur(4px) }
+    @keyframes rise { from { transform: translateY(28px); opacity: .4 } }
+    #cover { padding: 8px 0; position: relative; background: var(--paint) }
+    #cover canvas { margin: auto; height: clamp(94px,21vh,176px) }
+    #close { background: #ffffffdf; position: absolute; inset-inline-end: 14px; top: 14px }
+    .details { padding: 18px 22px 4px }
+    #current { font-size: 25px; line-height: 1.35 }
+    .summary { color: var(--muted); font-weight: 700; margin: 4px 0 12px; font-size: 14px }
+    #hint { line-height: 1.85 }
+    #tip { margin-top: 8px; color: var(--muted); line-height: 1.8 }
+    .submit { position: sticky; bottom: 0; background: var(--paper); padding: 14px 22px calc(18px + var(--bottom)) }
+    .action { width: 100%; border-radius: 17px; background: var(--ink); color: white; min-height: 54px; font-weight: 800; justify-content: center; font-size: 17px }
+    #feedback:not(:empty) { text-align: center; color: #983210; margin-bottom: 10px; font-size: 14px }
+    @media (max-width: 440px) {
+      :lang(en) .choice svg { display: none }
+      :lang(en) .choice button { padding: 0 3px; font-size: 13px }
+    }
+    @media (max-width: 390px) {
+      .choice svg { display: none }
+      .controls { gap: 4px; padding: 6px }
+      .choice button { padding: 0 3px; font-size: 13px }
+      .caption { padding-inline: 10px }
+      .arrow { width: 24px; height: 24px }
+    }
+    @media (max-width: 355px) {
+      .controls { flex-direction: column }
+      .choice, .stepper { width: 100% }
+      .arrow { display: none }
+      .caption strong { overflow-wrap: anywhere }
+    }
+    @media (min-width: 560px) {
+      #list { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 18px }
+      .stepper { width: 40% }
+      dialog { margin: auto; border-radius: 28px }
+    }
+    @media (min-width: 780px) {
+      #list { grid-template-columns: repeat(4,minmax(0,1fr)) }
+    }
+    @media (hover: hover) {
+      .game:hover canvas { transform: translateY(-2px) scale(1.05) }
+      .game:hover .arrow { background: white }
+      .stepper button:enabled:hover { background: #ffd2be }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, dialog[open] { animation: none; transition: none }
+    }
+    [hidden] { display: none !important }
+    .roomMenu, .roomLine, .roomTop, .actions, .strip, .seats { display: flex; align-items: center; gap: 8px; flex-wrap: wrap }
+    .roomMenu { margin-bottom: 20px; gap: 10px }
+    .roomMenu button { flex: 1; background: #e5dcff; font-weight: 800 }
+    .roomMenu button:first-child { background: #a7e8d5 }
+    .roomTop, .roomLine { justify-content: space-between }
+    #room { max-width: 580px; margin: auto }
+    #room button, #saved button, #join button, #room select {
+      background: white; border: 1px solid var(--line); padding: 8px 14px; border-radius: 15px;
+      min-height: 45px; font-size: 15px; font-weight: 700; overflow-wrap: anywhere;
+    }
+    #room button.strong, #join button { color: white; background: var(--ink); border-color: var(--ink) }
+    #room .danger { color: #a23420 }
+    #room button.wide, #saved button { width: 100%; margin-top: 10px }
+    #room .roomTop { margin-bottom: 12px }
+    #room .roomTop button { background: transparent; padding: 5px 10px }
+    #room .ticket { background: var(--paint); border-radius: 24px; padding: 14px 18px }
+    .ticket canvas { width: 105px; height: auto; margin: 0 }
+    .ticket h1 { font-size: 23px; margin: 0 }
+    #room .code { font: bold 19px monospace; letter-spacing: 2px; direction: ltr; background: #ffffffc9 }
+    .roomBox, #saved, #join {
+      border: 1px solid var(--line); border-radius: 20px; background: white; margin-block: 12px; padding: 15px;
+      overflow-wrap: anywhere;
+    }
+    .roomBox p, .roomBox h2 { white-space: pre-line; line-height: 1.8 }
+    .roomBox h2 { margin-bottom: 8px }
+    .roomBox .actions { margin-top: 9px }
+    #room .actions button { background: #f4f1eb; flex: 1 1 110px }
+    #room .board { display: grid; grid-template-columns: repeat(3, 1fr); gap: 7px; margin-top: 14px }
+    #room .board button { font-size: 27px; padding: 0; aspect-ratio: 1; background: #eee9ff; opacity: 1 }
+    .seats { margin-top: 12px }
+    .seats span { background: #f4f1eb; padding: 5px 12px; border-radius: 14px; overflow-wrap: anywhere }
+    .seats span.me { background: #bbecdb }
+    .roomBox summary { cursor: pointer; font-weight: 800; padding: 5px 0 }
+    .roomBox .roomLine, .roomBox form { margin-top: 12px }
+    #room .private { background: #e9e3ff; border-color: #d7cefa }
+    #room .private p { font-size: 18px; margin-top: 8px }
+    #room .private button { background: white }
+    .roomBox input, #join input, #room select {
+      font: inherit; min-width: 0; max-width: 100%; color: var(--ink); border: 1px solid #cac5cf;
+      background: white; border-radius: 13px; padding: 10px 12px;
+    }
+    .roomBox input, #join input { width: 100%; flex: 1; font-size: 16px }
+    .roomBox form:not(.strip) input { margin-bottom: 8px }
+    #join input { text-transform: uppercase; text-align: center; letter-spacing: 2px }
+    .muted { font-size: 14px; color: var(--muted) }
+    #room .success { background: #d4f4e3; padding: 10px 15px; border-radius: 14px; margin-top: 12px }
+    #status:not(:empty) { position: sticky; top: 5px; z-index: 4; background: #ffe4d5; color: #882d15; border-radius: 14px; margin: 8px 0; padding: 10px 14px }
+    #drawing { margin-top: 10px; border: 1px solid var(--line); border-radius: 12px; background: #fffdf7; aspect-ratio: 4/3 }
+    #drawing.enabled { pointer-events: auto; touch-action: none; cursor: crosshair }
+    .messages { max-height: 200px; overflow: auto; margin-block: 8px }
+    .messages p { padding: 5px 8px; background: #faf7ef; border-radius: 10px; margin-top: 4px }
+    .countdown { font-weight: 800; font-variant-numeric: tabular-nums }
+    main { padding-bottom: calc(108px + var(--bottom)) }
+    #tabs {
+      position: fixed; bottom: 0; inset-inline: 0; z-index: 3;
+      padding: 8px 10px calc(7px + var(--bottom)); border-top: 1px solid var(--line);
+      background: #fffdf8f7; backdrop-filter: blur(16px);
+    }
+    #tabs > div { max-width: 610px; margin: auto; display: flex; gap: 5px }
+    #tabs button { flex: 1; display: grid; justify-items: center; gap: 4px; padding: 7px 0 5px; font-size: 13px; font-weight: 700; color: var(--muted); border-radius: 17px }
+    #tabs svg { width: 23px; height: 23px }
+    #tabs [aria-current=page] { background: #ffe2cc; color: #842911 }
+    #account { max-width: 600px; margin: auto }
+    .playerCard { border-radius: 24px; padding: 18px; background: var(--paint); position: relative; overflow-wrap: anywhere }
+    .playerCard canvas { width: 38%; height: auto }
+    .playerCard .intro { flex: 1; min-width: 0 }
+    .playerCard h1 { margin: 0 0 3px }
+    .playerCard progress { width: 100%; height: 10px; display: block; margin: 14px 0 7px; border: 0; border-radius: 10px; background: #ffffff99; accent-color: var(--ink) }
+    progress::-webkit-progress-bar { background: #ffffff99; border-radius: 10px }
+    progress::-webkit-progress-value { background: var(--ink); border-radius: 10px }
+    .scoreGrid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 9px; margin: 12px 0 }
+    .scoreGrid div { background: white; border-radius: 17px; padding: 12px 2px; text-align: center; font-size: 13px; border: 1px solid var(--line) }
+    .scoreGrid strong { display: block; font-size: 21px }
+    #account .roomBox { padding: 17px }
+    #account .roomBox p { margin-block: 6px }
+    #account .rankLine { display: flex; align-items: center; gap: 10px; padding: 12px 4px; border-bottom: 1px solid var(--line) }
+    #account .rankLine:last-child { border: 0 }
+    .rankLine > div { min-width: 0; flex: 1 }
+    .rankLine canvas { width: 55px; border-radius: 10px; background: var(--paint) }
+    .rankLine .place { text-align: center; min-width: 28px; font-size: 18px }
+    .rankLine.me { background: #d3f5e8; border-radius: 14px }
+    #account .choice { margin-block: 12px }
+    #account .avatars { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 8px; margin: 10px 0 18px }
+    .avatars button { background: var(--paint); border-radius: 16px; border: 3px solid transparent; padding: 5px 0 }
+    .avatars [aria-pressed=true] { border-color: var(--ink); box-shadow: inset 0 0 0 2px white }
+    .playerCard .pill, #account .light { background: #ffffffcf; border: 1px solid #23203522 }
+    #account .light { width: 100%; margin-top: 10px }
+    #account form label { display: block; margin-bottom: 5px; font-weight: 700 }
+    #account form input { margin-top: 5px }
+    #account a { color: #843218 }
+    .badgeStrip { display: flex; flex-wrap: wrap; gap: 8px }
+    .badgeStrip span { border-radius: 18px; padding: 6px 12px; font-size: 14px; background: #ffebaf }
+    #account .won { color: #12684e }
+    #account .lost { color: #a13323 }
+    #account h3 { margin: 6px 0; font-size: 16px }
+    #account summary { line-height: 2 }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="brand" dir="ltr">
+        <svg viewBox="0 0 40 40" aria-hidden="true">
+          <path fill="#ff622f" stroke="none" d="M17 3Q20-2 23 3L26 7 32 6Q36 6 35 11L34 16 39 20Q42 23 37 26L32 28 31 34Q30 39 25 36L20 33 15 37Q10 40 9 34L8 29 3 27Q-2 25 2 20L6 16 5 10Q4 5 10 6L14 7Z"/>
+          <path d="M15 15v4m10-4v4M14 23q6 8 12 0" stroke-width="2.7"/>
+        </svg>
+        GameKeeper
+      </div>
+      <button class="pill" id="lang" dir="ltr">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>
+        <span id="language"></span>
+      </button>
+    </header>
+    <p id="status" role="status"></p>
+    <section id="account" hidden></section>
+    <section id="room" hidden></section>
+    <div id="browse">
+    <nav id="roomMenu" class="roomMenu" hidden>
+      <button class="pill" id="joinToggle"></button>
+      <button class="pill" id="resume"></button>
+    </nav>
+    <form class="strip" id="join" hidden>
+      <input id="roomCode" dir="ltr" maxlength="6" minlength="6" required autocomplete="off" autocapitalize="characters">
+      <button id="enter"></button>
+    </form>
+    <section id="saved" hidden></section>
+    <h1 id="heading"></h1>
+    <section class="controls">
+      <div class="choice">
+        <button class="pill" id="live">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2 20v-1a7 6 0 0114 0v1M16 5a3.5 3.5 0 010 7m2 2q4 1 4 6"/></svg>
+          <span id="together"></span>
+        </button>
+        <button class="pill" id="online">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 8q10-9 20 0M5.5 12q6.5-6 13 0M9 16q3-3 6 0"/><circle cx="12" cy="20" r="1" fill="currentColor"/></svg>
+          <span id="remote"></span>
+        </button>
+      </div>
+      <div class="stepper" dir="ltr">
+        <button id="minus">−</button>
+        <div class="quantity">
+          <output id="count" dir="auto" aria-live="polite"></output>
+          <select id="size"></select>
+        </div>
+        <button id="plus">+</button>
+      </div>
+    </section>
+    <div class="row">
+      <h2 id="title" aria-live="polite"></h2>
+      <button class="pill" id="roll">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><path stroke-width="3" d="M8 8h.1M16 16h.1M12 12h.1M8 16h.1M16 8h.1"/></svg>
+        <span id="random"></span>
+      </button>
+    </div>
+    <div id="list"></div>
+    </div>
+  </main>
+  <nav id="tabs" hidden>
+    <div>
+      <button id="gamesTab"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 5h10q3 0 4 5l1 7q0 4-4 2l-3-4H9l-3 4q-4 2-4-2l1-7q1-5 4-5Z"/><path d="M6 10h4M8 8v4M15 11h.2M18 9h.2"/></svg><span id="gamesLabel"></span></button>
+      <button id="rankTab"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v5q0 7-6 7T6 8ZM6 5H2q0 7 6 7M18 5h4q0 7-6 7M12 15v5M7 21h10"/></svg><span id="rankLabel"></span></button>
+      <button id="guideTab"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15"/></svg><span id="guideLabel"></span></button>
+      <button id="profileTab"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"/><path d="M4 21q0-7 8-7t8 7Z"/></svg><span id="profileLabel"></span></button>
+    </div>
+  </nav>
+  <dialog id="sheet" aria-labelledby="current">
+    <div id="cover">
+      <canvas id="art" width="600" height="390" aria-hidden="true"></canvas>
+      <button id="close" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button>
+    </div>
+    <div class="details">
+      <h2 id="current"></h2>
+      <p class="summary" id="summary"></p>
+      <p id="hint"></p>
+      <p id="tip"></p>
+    </div>
+    <div class="submit">
+      <p id="feedback" role="status"></p>
+      <button class="action" id="go"></button>
+    </div>
+  </dialog>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <script src="catalog.js"></script>
+  <script src="app.js"></script>
+  <script src="room.js"></script>
+</body>
+</html>
