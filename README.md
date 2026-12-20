@@ -4,6 +4,10 @@
 
 A bilingual Telegram party game host for 1–20 players. Friends can play in a private Mini App room or use a shared card inside a Telegram group. Both use the same Python game engine and SQLite score history.
 
+[**Download the 42-second animated walkthrough (MP4)**](https://github.com/mehradarshad/mehradarshad/releases/download/portfolio-demos-v1/gamekeeper-walkthrough.mp4)
+
+This illustrated three-player round shows how the shared canvas and private roles work in Fake Artist. It uses simulated data.
+
 ![Four games and their supported player counts](docs/cover.png)
 
 ## Try a round of Fake Artist
